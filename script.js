@@ -174,11 +174,12 @@ document.addEventListener("DOMContentLoaded", () => {
         if (musicToggle.contains(event.target)) return;
 
         playMusic();
-        document.removeEventListener("click", startMusic);
     }
 
+    // Fallback if browser blocks autoplay
     document.addEventListener("click", startMusic);
 
+    // Pause or resume music
     musicToggle.addEventListener("click", () => {
         document.removeEventListener("click", startMusic);
 
@@ -190,6 +191,7 @@ document.addEventListener("DOMContentLoaded", () => {
     });
 
     music.addEventListener("play", () => {
+        document.removeEventListener("click", startMusic);
         musicToggle.textContent = "♫";
         musicToggle.classList.add("playing");
         musicToggle.setAttribute("aria-label", "Pause music");
@@ -200,8 +202,10 @@ document.addEventListener("DOMContentLoaded", () => {
         musicToggle.classList.remove("playing");
         musicToggle.setAttribute("aria-label", "Play music");
     });
-});
 
+    // Automatically start music when website loads
+    playMusic();
+});
 document.querySelectorAll("[data-countdown]").forEach((timer) => {
   updateCountdown(timer);
   window.setInterval(() => updateCountdown(timer), 1000);
