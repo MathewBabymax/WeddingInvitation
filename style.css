@@ -239,3 +239,39 @@ a { color: inherit; }
 @media (hover: none), (pointer: coarse) {
   .event-tile, .event-tile::before { transition: none; transform: none; }
 }
+/* Floating music button */
+.music-toggle {
+    position: fixed;
+    bottom: 25px;
+    right: 20px;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #F5E3D7;
+    border: 1px solid #C49A62;
+    color: #49352F;
+    font-size: 24px;
+    cursor: pointer;
+    z-index: 9999;
+    box-shadow: 0 4px 15px rgba(73, 53, 47, 0.2);
+    transition: all 0.3s ease;
+}
+
+.music-toggle.playing {
+    animation: musicPulse 2s infinite;
+}
+
+@keyframes musicPulse {
+    0%, 100% {
+        box-shadow: 0 0 0 0 rgba(196, 154, 98, 0.4);
+    }
+    50% {
+        box-shadow: 0 0 0 8px rgba(196, 154, 98, 0);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .music-toggle.playing {
+        animation: none;
+    }
+}
