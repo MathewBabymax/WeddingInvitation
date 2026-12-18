@@ -1,13 +1,22 @@
 :root {
-  --forest: #14231d;
-  --forest-2: #1d3027;
-  --forest-3: #2a4034;
-  --cream: #eee4d3;
-  --parchment: #e3d4bd;
-  --gold: #c6a66e;
-  --gold-light: #e3cc9b;
-  --ink: #28372e;
-  --muted: #b7b0a1;
+  /* Main peach backgrounds */
+  --forest: #F5E3D7;
+  --forest-2: #EBC6B3;
+  --forest-3: #D6A98F;
+
+  /* Cream and parchment */
+  --cream: #FFF9F4;
+  --parchment: #F1DFD2;
+
+  /* Gold accents */
+  --gold: #C49A62;
+  --gold-light: #E6CDA8;
+
+  /* Text colours */
+  --ink: #49352F;
+  --muted: #92796D;
+
+  /* Typography */
   --serif: "Cormorant Garamond", Georgia, serif;
   --sans: "DM Sans", Arial, sans-serif;
 }
