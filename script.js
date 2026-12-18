@@ -9,9 +9,9 @@
    events: ["engagement", "wedding"]  both celebrations
    ============================================================ */
 const invitations = {
-  "ENGAGEMENT-DEMO": { guest: "", events: ["engagement"] },
-  "WEDDING-DEMO": { guest: "", events: ["wedding"] },
-  "BOTH-DEMO": { guest: "", events: ["engagement", "wedding"] }
+  "ENGAGEMENT": { guest: "", events: ["engagement"] },
+  "WEDDING": { guest: "", events: ["wedding"] },
+  "INVITATION": { guest: "", events: ["engagement", "wedding"] }
 };
 
 const eventCopy = {
