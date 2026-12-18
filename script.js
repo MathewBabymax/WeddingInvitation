@@ -157,6 +157,50 @@ function updateCountdown(timer) {
     if (label) label.textContent = "THE CELEBRATION DAY IS HERE";
   }
 }
+// Background wedding music
+document.addEventListener("DOMContentLoaded", () => {
+    const music = document.getElementById("backgroundMusic");
+    const musicToggle = document.getElementById("musicToggle");
+
+    if (!music || !musicToggle) return;
+
+    music.volume = 0.35;
+
+    function playMusic() {
+        music.play().catch(() => {});
+    }
+
+    function startMusic(event) {
+        if (musicToggle.contains(event.target)) return;
+
+        playMusic();
+        document.removeEventListener("click", startMusic);
+    }
+
+    document.addEventListener("click", startMusic);
+
+    musicToggle.addEventListener("click", () => {
+        document.removeEventListener("click", startMusic);
+
+        if (music.paused) {
+            playMusic();
+        } else {
+            music.pause();
+        }
+    });
+
+    music.addEventListener("play", () => {
+        musicToggle.textContent = "♫";
+        musicToggle.classList.add("playing");
+        musicToggle.setAttribute("aria-label", "Pause music");
+    });
+
+    music.addEventListener("pause", () => {
+        musicToggle.textContent = "♪";
+        musicToggle.classList.remove("playing");
+        musicToggle.setAttribute("aria-label", "Play music");
+    });
+});
 
 document.querySelectorAll("[data-countdown]").forEach((timer) => {
   updateCountdown(timer);
