@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14231d">
+  <meta name="description" content="Join Anjima and Mathew as they celebrate their engagement on December 28, 2026 and wedding on January 7, 2027.">
+  <meta property="og:title" content="Anjima & Mathew | Wedding Invitation">
+  <meta property="og:description" content="Together with our families, we joyfully invite you to celebrate with us.">
+  <meta property="og:image" content="assets/og-image.jpg">
+  <title>Anjima &amp; Mathew | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to invitation</a>
+
+  <!-- The supplied 5.5-second opening clip plays before the website. -->
+  <div class="film-intro" id="filmIntro" aria-label="Opening wedding invitation">
+    <video id="introVideo" class="film-intro__video" autoplay muted playsinline preload="auto" poster="assets/hero-poster.jpg">
+      <source src="assets/intro.mp4" type="video/mp4">
+    </video>
+    <div class="film-intro__shade"></div>
+    <p class="film-intro__caption">A celebration of love</p>
+    <button class="skip-intro" id="skipIntro" type="button">Enter invitation <span aria-hidden="true">↗</span></button>
+  </div>
+
+  <main id="main" class="site" aria-hidden="true">
+    <nav class="site-nav" aria-label="Invitation navigation">
+      <a class="nav-mark" href="#home" aria-label="Back to beginning">A <span>&amp;</span> M</a>
+      <div class="nav-links">
+        <a href="#home">Welcome</a>
+        <a href="#celebrations" data-nav-event="engagement">Engagement</a>
+        <a href="#celebrations" data-nav-event="wedding">Wedding</a>
+      </div>
+      <a class="nav-date" href="#celebrations">2026 — 2027</a>
+    </nav>
+
+    <header class="hero" id="home">
+      <div class="hero__image" aria-hidden="true"></div>
+      <div class="hero__veil" aria-hidden="true"></div>
+      <div class="hero__frame" aria-hidden="true"></div>
+      <div class="hero__content">
+        <p class="eyebrow reveal">TOGETHER WITH OUR FAMILIES</p>
+        <div class="hero__ornament reveal" aria-hidden="true"><span></span> ✦ <span></span></div>
+        <h1 class="couple-names reveal"><span>Anjima</span><i>&amp;</i><span>Mathew</span></h1>
+        <div class="family-panel reveal" aria-label="Parents of the couple">
+          <div class="family-panel__side">
+            <span class="family-label">BRIDE'S PARENTS</span>
+            <p>Johnson George<br>&amp; Jini Johnson</p>
+          </div>
+          <div class="family-panel__divider" aria-hidden="true"></div>
+          <div class="family-panel__side">
+            <span class="family-label">GROOM'S PARENTS</span>
+            <p>M. V. Baby<br>&amp; Mary Baby</p>
+          </div>
+        </div>
+        <p class="guest-greeting" id="guestGreeting" hidden></p>
+        <p class="welcome-copy reveal">With the blessings of our parents, we joyfully invite you to share in the happiness of our special days.</p>
+        <p class="hero__dates reveal" id="heroDates">28 DECEMBER 2026 <b>✦</b> 07 JANUARY 2027</p>
+        <a class="discover-link reveal" href="#celebrations"><span>DISCOVER THE CELEBRATIONS</span><i aria-hidden="true">↓</i></a>
+      </div>
+      <div class="hero__bottom-note" aria-hidden="true">A NEW CHAPTER BEGINS</div>
+    </header>
+
+    <section class="welcome-section section-shell" id="celebrations">
+      <div class="section-kicker reveal">THE JOY OF TWO MOMENTS</div>
+      <h2 class="section-title reveal">Two celebrations.<br><em>One beautiful beginning.</em></h2>
+      <p class="section-intro reveal">We would be honoured to have you with us as we begin this new chapter together.</p>
+      <div class="gold-flourish reveal" aria-hidden="true">❧ <span>✦</span> ❧</div>
+      <div class="event-selector" id="eventSelector">
+        <a class="event-tile event-tile--engagement reveal" data-event-link="engagement" href="#engagement">
+          <span class="event-tile__number">01 / THE FIRST MOMENT</span>
+          <span class="event-tile__title">Engagement</span>
+          <span class="event-tile__date">28 December 2026</span>
+          <span class="event-tile__action">EXPLORE DETAILS <b>↗</b></span>
+        </a>
+        <a class="event-tile event-tile--wedding reveal" data-event-link="wedding" href="#wedding">
+          <span class="event-tile__number">02 / THE PROMISE</span>
+          <span class="event-tile__title">Wedding</span>
+          <span class="event-tile__date">07 January 2027</span>
+          <span class="event-tile__action">EXPLORE DETAILS <b>↗</b></span>
+        </a>
+      </div>
+      <p class="invitation-note reveal" id="invitationNote">Please explore the celebration details below.</p>
+    </section>
+
+    <section class="event-section event-section--engagement" id="engagement" data-event-section="engagement">
+      <div class="event-backdrop event-backdrop--engagement" aria-hidden="true"></div>
+      <div class="event-inner">
+        <div class="event-heading reveal">
+          <p class="eyebrow">THE FIRST CELEBRATION</p>
+          <div class="event-heading__ornament" aria-hidden="true">✦</div>
+          <h2>Our <em>Engagement</em></h2>
+          <p class="event-date">MONDAY <span>—</span> 28 DECEMBER 2026</p>
+        </div>
+        <div class="countdown-panel reveal">
+          <p class="countdown-label">COUNTING DOWN TO OUR ENGAGEMENT</p>
+          <div class="countdown" data-countdown="2026-12-28T23:30:00+05:30" aria-label="Engagement countdown">
+            <div class="countdown__unit"><strong data-days>--</strong><span>DAYS</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-hours>--</strong><span>HOURS</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-minutes>--</strong><span>MINUTES</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-seconds>--</strong><span>SECONDS</span></div>
+          </div>
+          <p class="countdown-timezone">INDIA STANDARD TIME</p>
+        </div>
+        <div class="event-info-grid">
+          <article class="event-info-card reveal">
+            <span class="event-info-card__icon" aria-hidden="true">✧</span>
+            <p class="eyebrow">THE ENGAGEMENT</p>
+            <h3>11:30 <small>PM</small></h3>
+            <p>St. Joseph's Church<br>Neriamangalam</p>
+          </article>
+          <article class="event-info-card reveal">
+            <span class="event-info-card__icon" aria-hidden="true">✧</span>
+            <p class="eyebrow">THE RECEPTION</p>
+            <h3>11:30 <small>PM</small></h3>
+            <p>St. Joseph's Church<br>Neriamangalam</p>
+          </article>
+        </div>
+        <div class="venue reveal">
+          <div class="venue__heading">
+            <p class="eyebrow">WE LOOK FORWARD TO SEEING YOU</p>
+            <h3>St. Joseph's Church</h3>
+            <p>Neriamangalam</p>
+          </div>
+          <div class="map-frame">
+            <iframe title="Map to St. Joseph's Church, Neriamangalam" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.540395784433!2d76.77225327450904!3d10.054732272091572!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07eba14361cdab%3A0x55cbdafc76836693!2sSt.%20Joseph's%20Church%2C%20Neriamangalam!5e0!3m2!1sen!2sca!4v1797581776449!5m2!1sen!2sca" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <a class="directions-link" href="https://www.google.com/maps/search/?api=1&query=St.+Joseph%27s+Church+Neriamangalam" target="_blank" rel="noopener">OPEN IN GOOGLE MAPS <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="event-section event-section--wedding" id="wedding" data-event-section="wedding">
+      <div class="event-backdrop event-backdrop--wedding" aria-hidden="true"></div>
+      <div class="event-inner">
+        <div class="event-heading reveal">
+          <p class="eyebrow">THE DAY WE SAY “I DO”</p>
+          <div class="event-heading__ornament" aria-hidden="true">✦</div>
+          <h2>Our <em>Wedding</em></h2>
+          <p class="event-date">THURSDAY <span>—</span> 07 JANUARY 2027</p>
+        </div>
+        <div class="countdown-panel reveal">
+          <p class="countdown-label">COUNTING DOWN TO OUR WEDDING</p>
+          <div class="countdown" data-countdown="2027-01-07T10:00:00+05:30" aria-label="Wedding countdown">
+            <div class="countdown__unit"><strong data-days>--</strong><span>DAYS</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-hours>--</strong><span>HOURS</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-minutes>--</strong><span>MINUTES</span></div><i>:</i>
+            <div class="countdown__unit"><strong data-seconds>--</strong><span>SECONDS</span></div>
+          </div>
+          <p class="countdown-timezone">INDIA STANDARD TIME</p>
+        </div>
+        <div class="event-info-grid">
+          <article class="event-info-card reveal">
+            <span class="event-info-card__icon" aria-hidden="true">✧</span>
+            <p class="eyebrow">THE WEDDING CEREMONY</p>
+            <h3>10:00 <small>AM</small></h3>
+            <p>Martha Mariyam Cathedral<br>Valiyapally, Kothamangalam</p>
+          </article>
+          <article class="event-info-card reveal">
+            <span class="event-info-card__icon" aria-hidden="true">✧</span>
+            <p class="eyebrow">THE RECEPTION</p>
+            <h3>12:00 <small>PM</small></h3>
+            <p>Church Parish Hall<br>Reception begins around noon</p>
+          </article>
+        </div>
+        <div class="venue reveal">
+          <div class="venue__heading">
+            <p class="eyebrow">CELEBRATE WITH US</p>
+            <h3>Martha Mariyam Cathedral</h3>
+            <p>Valiyapally, Kothamangalam</p>
+          </div>
+          <div class="map-frame">
+            <iframe title="Map to Martha Mariyam Cathedral Valiyapally, Kothamangalam" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3928.424966507328!2d76.6273554745094!3d10.064222271927349!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b07e61aab3fa6fd%3A0x840b2c919b35cc72!2sMartha%20Mariyam%20Cathedral%20Valiyapally!5e0!3m2!1sen!2sca!4v1797581912749!5m2!1sen!2sca" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          </div>
+          <a class="directions-link" href="https://www.google.com/maps/search/?api=1&query=Martha+Mariyam+Cathedral+Valiyapally+Kothamangalam" target="_blank" rel="noopener">OPEN IN GOOGLE MAPS <span>↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="closing" id="closing">
+      <div class="closing__frame" aria-hidden="true"></div>
+      <div class="closing__content reveal">
+        <p class="eyebrow">WITH LOVE AND GRATITUDE</p>
+        <div class="closing__ornament" aria-hidden="true">❧ ✦ ❧</div>
+        <h2>Anjima <i>&amp;</i> Mathew</h2>
+        <p>We can't wait to celebrate with you.</p>
+        <a href="#home" class="back-to-top">RETURN TO THE BEGINNING ↑</a>
+      </div>
+    </footer>
+  </main>
+  <noscript><p class="noscript">Please enable JavaScript to view the animated invitation and countdowns.</p></noscript>
+</body>
+</html>
